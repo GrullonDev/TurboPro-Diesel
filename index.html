@@ -14,6 +14,7 @@
   <meta name="language" content="es" />
   <meta name="geo.region" content="GT" />
   <meta name="geo.placename" content="Ciudad de Guatemala" />
+  <meta name="theme-color" content="#0D0D0D" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="TurboPro - Laboratorio de Inyeccion Diesel en Guatemala" />
@@ -29,6 +30,10 @@
   <meta name="twitter:title" content="TurboPro - Laboratorio de Inyeccion Diesel" />
   <meta name="twitter:description"
     content="Diagnostico, limpieza, calibracion y reparacion de inyectores diesel en Guatemala." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FF6B00'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='white' font-family='Arial' font-weight='900' font-size='18'%3ET%3C/text%3E%3C/svg%3E" />
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -70,13 +75,16 @@
 </head>
 
 <body>
+  <!-- Skip to content (accessibility) -->
+  <a href="#main-content" class="skip-link" id="skipLink">Saltar al contenido principal</a>
+
   <div class="background-grid" aria-hidden="true"></div>
 
   <!-- ===== Navbar ===== -->
-  <nav class="navbar" id="navbar">
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegacion principal">
     <div class="navbar-inner">
-      <a href="#" class="logo">
-        <span class="logo-icon">
+      <a href="#" class="logo" aria-label="TurboPro Diesel - Inicio">
+        <span class="logo-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
             stroke-linejoin="round">
             <circle cx="12" cy="12" r="3" />
@@ -86,603 +94,764 @@
         </span>
         <span class="logo-text"><span class="logo-turbo">TURBO</span><span class="logo-pro">PRO</span></span>
       </a>
-      <button class="nav-toggle" id="navToggle" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#hero">Inicio</a></li>
-        <li><a href="#about">Nosotros</a></li>
-        <li><a href="#process">Proceso</a></li>
-        <li><a href="#services">Servicios</a></li>
-        <li><a href="#fleet">Flotas</a></li>
-        <li><a href="#contact">Contacto</a></li>
+      <div class="navbar-actions">
+        <button class="contrast-toggle" id="contrastToggle" aria-label="Alternar modo de alto contraste"
+          title="Alto contraste">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegacion" aria-expanded="false"
+          aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <ul class="nav-links" id="navLinks" role="menubar">
+        <li role="none"><a href="#hero" role="menuitem">Inicio</a></li>
+        <li role="none"><a href="#about" role="menuitem">Nosotros</a></li>
+        <li role="none"><a href="#process" role="menuitem">Proceso</a></li>
+        <li role="none"><a href="#services" role="menuitem">Servicios</a></li>
+        <li role="none"><a href="#fleet" role="menuitem">Flotas</a></li>
+        <li role="none"><a href="#contact" role="menuitem">Contacto</a></li>
       </ul>
     </div>
   </nav>
 
-  <!-- ===== Hero ===== -->
-  <header class="hero" id="hero">
-    <div class="hero-inner">
-      <div class="hero-text">
-        <span class="badge">LABORATORIO ESPECIALIZADO</span>
-        <h1>Inyeccion<br>Diesel de<br>Alta Precision</h1>
-        <p>Diagnostico, limpieza y calibracion de inyectores diesel con tecnologia de punta. Mas de 10 anos garantizando
-          el maximo rendimiento de tu motor.</p>
-        <div class="hero-buttons">
-          <a href="https://wa.me/50200000000" target="_blank" rel="noopener" class="btn btn-primary">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" style="margin-right:8px">
+  <!-- Main content anchor for skip-link -->
+  <main id="main-content">
+
+    <!-- ===== Hero ===== -->
+    <header class="hero" id="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <span class="badge">LABORATORIO ESPECIALIZADO</span>
+          <h1>Inyeccion<br>Diesel de<br>Alta Precision</h1>
+          <p>Diagnostico, limpieza y calibracion de inyectores diesel con tecnologia de punta. Mas de 10 anos
+            garantizando el maximo rendimiento de tu motor.</p>
+          <div class="hero-buttons">
+            <a href="https://wa.me/50200000000" target="_blank" rel="noopener" class="btn btn-primary"
+              aria-label="Contactar por WhatsApp para solicitar servicio">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" style="margin-right:8px"
+                aria-hidden="true">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              SOLICITAR SERVICIO
+            </a>
+            <a href="#services" class="btn btn-outline">VER SERVICIOS</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="stats-grid" role="list" aria-label="Estadisticas clave">
+            <div class="stat-card" role="listitem">
+              <span class="stat-value">10+</span>
+              <span class="stat-label">Anos de<br>experiencia</span>
+            </div>
+            <div class="stat-card" role="listitem">
+              <span class="stat-value">5K+</span>
+              <span class="stat-label">Inyectores<br>reparados</span>
+            </div>
+            <div class="stat-card" role="listitem">
+              <span class="stat-value">99%</span>
+              <span class="stat-label">Clientes<br>satisfechos</span>
+            </div>
+            <div class="stat-card" role="listitem">
+              <span class="stat-value">24h</span>
+              <span class="stat-label">Entrega<br>express</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== Promotions Banner ===== -->
+    <section class="promos" id="promos" aria-label="Promociones activas">
+      <div class="promos-inner">
+        <div class="promos-track" id="promosTrack">
+          <div class="promo-slide active" role="group" aria-label="Promocion 1 de 3">
+            <div class="promo-content">
+              <span class="promo-badge">OFERTA</span>
+              <div class="promo-text">
+                <h3>Paquete Completo de 4 Inyectores</h3>
+                <p>Diagnostico + Limpieza Ultrasonica + Calibracion. Incluye informe tecnico.</p>
+              </div>
+              <div class="promo-cta">
+                <span class="promo-price">Desde Q.1,200</span>
+                <a href="https://wa.me/50236181053?text=Hola%2C%20me%20interesa%20el%20paquete%20completo%20de%204%20inyectores"
+                  target="_blank" rel="noopener" class="btn btn-primary btn-sm"
+                  aria-label="Solicitar paquete completo de 4 inyectores">Solicitar</a>
+              </div>
+            </div>
+          </div>
+          <div class="promo-slide" role="group" aria-label="Promocion 2 de 3">
+            <div class="promo-content">
+              <span class="promo-badge promo-badge-green">FLOTAS</span>
+              <div class="promo-text">
+                <h3>10% de Descuento en Servicios para Flotas</h3>
+                <p>Para empresas con 5 o mas vehiculos diesel. Contrato mensual disponible.</p>
+              </div>
+              <div class="promo-cta">
+                <span class="promo-price">10% OFF</span>
+                <a href="https://wa.me/50236181053?text=Hola%2C%20me%20interesa%20el%20descuento%20para%20flotas"
+                  target="_blank" rel="noopener" class="btn btn-primary btn-sm"
+                  aria-label="Solicitar descuento para flotas">Solicitar</a>
+              </div>
+            </div>
+          </div>
+          <div class="promo-slide" role="group" aria-label="Promocion 3 de 3">
+            <div class="promo-content">
+              <span class="promo-badge promo-badge-blue">EXPRESS</span>
+              <div class="promo-text">
+                <h3>Servicio Express en 4 Horas</h3>
+                <p>¿Necesita su vehiculo rapido? Servicio prioritario con entrega garantizada.</p>
+              </div>
+              <div class="promo-cta">
+                <span class="promo-price">+Q.150</span>
+                <a href="https://wa.me/50236181053?text=Hola%2C%20necesito%20el%20servicio%20express" target="_blank"
+                  rel="noopener" class="btn btn-primary btn-sm" aria-label="Solicitar servicio express">Solicitar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="promos-controls" role="group" aria-label="Controles de promociones">
+          <button class="promo-dot active" data-index="0" aria-label="Ver promocion 1"></button>
+          <button class="promo-dot" data-index="1" aria-label="Ver promocion 2"></button>
+          <button class="promo-dot" data-index="2" aria-label="Ver promocion 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About Us ===== -->
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div class="about-text">
+          <span class="section-tag">SOBRE NOSOTROS</span>
+          <h2>La confianza del<br>transporte guatemalteco</h2>
+          <p>Somos un laboratorio de inyeccion diesel fundado con la mision de ofrecer soluciones tecnicas de alto nivel
+            al sector transportista de Guatemala. Contamos con equipos de diagnostico de ultima generacion y un equipo
+            de tecnicos certificados con mas de una decada de experiencia.</p>
+          <p>Nuestro compromiso es devolver a cada inyector su rendimiento original, prolongando la vida util del motor
+            y contribuyendo a un transporte mas eficiente y limpio para nuestro pais.</p>
+          <div class="about-highlights" role="list" aria-label="Datos clave">
+            <div class="about-highlight" role="listitem">
+              <span class="about-highlight-value">3</span>
+              <span class="about-highlight-label">Tecnicos<br>certificados</span>
+            </div>
+            <div class="about-highlight" role="listitem">
+              <span class="about-highlight-value">2</span>
+              <span class="about-highlight-label">Bancos de prueba<br>de ultima generacion</span>
+            </div>
+            <div class="about-highlight" role="listitem">
+              <span class="about-highlight-value">100%</span>
+              <span class="about-highlight-label">Repuestos<br>originales</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h4>Mision</h4>
+            <p>Garantizar el maximo rendimiento de los motores diesel a traves de un servicio tecnico preciso, rapido y
+              confiable.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 16v-4M12 8h.01" />
+              </svg>
+            </div>
+            <h4>Vision</h4>
+            <p>Ser el laboratorio de referencia en Centro America para servicios de inyeccion diesel, impulsando la
+              eficiencia del transporte regional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Before / After Comparison ===== -->
+    <section class="comparison" id="comparison" aria-label="Comparacion antes y despues">
+      <div class="section-header">
+        <span class="section-tag">RESULTADOS REALES</span>
+        <h2>Antes y Despues de<br>nuestro servicio</h2>
+        <p class="section-sub">Deslize para ver la diferencia en un inyector diesel real.</p>
+      </div>
+      <div class="comparison-slider" id="comparisonSlider" role="img"
+        aria-label="Comparacion visual: inyector sucio a la izquierda, inyector limpio a la derecha. Use el control deslizante para explorar.">
+        <div class="comparison-before">
+          <div class="comparison-label comparison-label-before">ANTES</div>
+          <div class="comparison-img-placeholder before-img">
+            <div class="injector-visual dirty">
+              <div class="injector-body"></div>
+              <div class="injector-nozzle dirty-nozzle"></div>
+              <div class="injector-deposit deposit-1"></div>
+              <div class="injector-deposit deposit-2"></div>
+              <div class="injector-deposit deposit-3"></div>
+            </div>
+            <span class="comparison-caption">Inyector con depositos de carbonilla y desgaste</span>
+          </div>
+        </div>
+        <div class="comparison-after">
+          <div class="comparison-label comparison-label-after">DESPUES</div>
+          <div class="comparison-img-placeholder after-img">
+            <div class="injector-visual clean">
+              <div class="injector-body"></div>
+              <div class="injector-nozzle clean-nozzle"></div>
+              <div class="injector-sparkle sparkle-1"></div>
+              <div class="injector-sparkle sparkle-2"></div>
+              <div class="injector-sparkle sparkle-3"></div>
+            </div>
+            <span class="comparison-caption">Inyector limpio, calibrado y restaurado</span>
+          </div>
+        </div>
+        <div class="comparison-handle" id="comparisonHandle" role="slider"
+          aria-label="Control deslizante de comparacion" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"
+          tabindex="0">
+          <div class="handle-line"></div>
+          <div class="handle-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </div>
+          <div class="handle-line"></div>
+        </div>
+      </div>
+      <div class="comparison-stats">
+        <div class="comparison-stat">
+          <span class="comparison-stat-value">-40%</span>
+          <span class="comparison-stat-label">Emisiones</span>
+        </div>
+        <div class="comparison-stat">
+          <span class="comparison-stat-value">-15%</span>
+          <span class="comparison-stat-label">Consumo diesel</span>
+        </div>
+        <div class="comparison-stat">
+          <span class="comparison-stat-value">+25%</span>
+          <span class="comparison-stat-label">Potencia recuperada</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Process ===== -->
+    <section class="process" id="process">
+      <div class="section-header">
+        <span class="section-tag">COMO TRABAJAMOS</span>
+        <h2>Un proceso claro<br>y transparente</h2>
+        <p class="section-sub">De la recepcion a la entrega, cada paso esta disenado para su tranquilidad.</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-number" aria-hidden="true">01</div>
+          <div class="step-content">
+            <h3>Recepcion</h3>
+            <p>Recibimos su inyector y realizamos una inspeccion visual inicial. Le brindamos un presupuesto sin
+              compromiso.</p>
+          </div>
+          <span class="step-time">15 min</span>
+        </div>
+        <div class="process-connector" aria-hidden="true"></div>
+        <div class="process-step">
+          <div class="step-number" aria-hidden="true">02</div>
+          <div class="step-content">
+            <h3>Diagnostico</h3>
+            <p>Analizamos el inyector en nuestro banco de prueba computarizado para identificar fallas con precision.
+            </p>
+          </div>
+          <span class="step-time">1 - 2 horas</span>
+        </div>
+        <div class="process-connector" aria-hidden="true"></div>
+        <div class="process-step">
+          <div class="step-number" aria-hidden="true">03</div>
+          <div class="step-content">
+            <h3>Limpieza y Reparacion</h3>
+            <p>Realizamos limpieza ultrasonica y reemplazamos componentes danados con repuestos originales.</p>
+          </div>
+          <span class="step-time">2 - 4 horas</span>
+        </div>
+        <div class="process-connector" aria-hidden="true"></div>
+        <div class="process-step">
+          <div class="step-number" aria-hidden="true">04</div>
+          <div class="step-content">
+            <h3>Calibracion y Entrega</h3>
+            <p>Calibramos segun especificaciones del fabricante y le entregamos con informe tecnico detallado.</p>
+          </div>
+          <span class="step-time">1 - 2 horas</span>
+        </div>
+      </div>
+      <div class="process-note" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"
+          aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <polyline points="12 6 12 12 16 14" />
+        </svg>
+        <span>Tiempo total promedio: <strong>4 a 8 horas</strong>. Servicio express en 24 horas disponible.</span>
+      </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section class="services" id="services">
+      <div class="section-header">
+        <span class="section-tag">NUESTROS SERVICIOS</span>
+        <h2>Soluciones completas<br>para tu sistema de inyeccion</h2>
+      </div>
+      <div class="services-grid" role="list" aria-label="Lista de servicios">
+        <div class="service-card" role="listitem">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+          </div>
+          <h3>Diagnostico</h3>
+          <p>Identificacion precisa de fallas con equipo computarizado de ultima generacion.</p>
+        </div>
+        <div class="service-card" role="listitem">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+            </svg>
+          </div>
+          <h3>Limpieza Ultrasonica</h3>
+          <p>Limpieza profunda de inyectores mediante ultrasonido sin dano a componentes.</p>
+        </div>
+        <div class="service-card" role="listitem">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+              <polyline points="17 6 23 6 23 12" />
+            </svg>
+          </div>
+          <h3>Calibracion</h3>
+          <p>Ajuste de caudales y patrones de inyeccion segun especificaciones del fabricante.</p>
+        </div>
+        <div class="service-card" role="listitem">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+            </svg>
+          </div>
+          <h3>Reparacion</h3>
+          <p>Reemplazo de sellos, toberas y partes internas con repuestos originales.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Brands ===== -->
+    <section class="brands" id="brands">
+      <div class="section-header">
+        <span class="section-tag">MARCAS ATENDIDAS</span>
+        <h2>Trabajamos con las principales<br>marcas del mercado diesel</h2>
+      </div>
+      <div class="brands-grid" role="list" aria-label="Marcas de inyectores">
+        <div class="brand-item" role="listitem"><span>Bosch</span></div>
+        <div class="brand-item" role="listitem"><span>Denso</span></div>
+        <div class="brand-item" role="listitem"><span>Delphi</span></div>
+        <div class="brand-item" role="listitem"><span>Siemens</span></div>
+        <div class="brand-item" role="listitem"><span>Stanadyne</span></div>
+        <div class="brand-item" role="listitem"><span>Lucas</span></div>
+        <div class="brand-item" role="listitem"><span>Common Rail</span></div>
+        <div class="brand-item" role="listitem"><span>CP pumps</span></div>
+      </div>
+      <div class="brands-vehicles">
+        <span class="section-tag">VEHICULOS</span>
+        <div class="vehicle-tags" role="list" aria-label="Marcas de vehiculos">
+          <span class="vehicle-tag" role="listitem">Toyota</span>
+          <span class="vehicle-tag" role="listitem">Nissan</span>
+          <span class="vehicle-tag" role="listitem">Ford</span>
+          <span class="vehicle-tag" role="listitem">Chevrolet</span>
+          <span class="vehicle-tag" role="listitem">Mercedes-Benz</span>
+          <span class="vehicle-tag" role="listitem">Hino</span>
+          <span class="vehicle-tag" role="listitem">Mitsubishi</span>
+          <span class="vehicle-tag" role="listitem">Isuzu</span>
+          <span class="vehicle-tag" role="listitem">Hyundai</span>
+          <span class="vehicle-tag" role="listitem">Kia</span>
+          <span class="vehicle-tag" role="listitem">Volkswagen</span>
+          <span class="vehicle-tag" role="listitem">Volvo</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Fleet / B2B ===== -->
+    <section class="fleet" id="fleet">
+      <div class="fleet-inner">
+        <div class="fleet-text">
+          <span class="section-tag">SERVICIO PARA FLOTAS</span>
+          <h2>Soluciones para empresas<br>de transporte y logistica</h2>
+          <p>Ofrecemos planes de mantenimiento preventivo para flotas de transporte de carga, pasajeros y maquinaria
+            pesada. Contratos mensuales con precios preferenciales y servicio prioritario.</p>
+          <ul class="fleet-features" role="list" aria-label="Beneficios para flotas">
+            <li role="listitem">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"
+                aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              Descuentos por volumen en servicio de inyectores
+            </li>
+            <li role="listitem">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"
+                aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              Servicio prioritario con entrega en menos de 24 horas
+            </li>
+            <li role="listitem">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"
+                aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              Informes tecnicos por unidad para control de flota
+            </li>
+            <li role="listitem">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"
+                aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              Asesoria tecnica para optimizar consumo de diesel
+            </li>
+            <li role="listitem">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"
+                aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              Revision preventiva programada
+            </li>
+          </ul>
+          <a href="https://wa.me/50236181053?text=Hola%2C%20me%20interesa%20el%20servicio%20para%20flotas"
+            target="_blank" rel="noopener" class="btn btn-primary fleet-btn"
+            aria-label="Solicitar cotizacion para flota">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" style="margin-right:8px"
+              aria-hidden="true">
               <path
                 d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
             </svg>
-            SOLICITAR SERVICIO
+            Cotizacion para mi flota
           </a>
-          <a href="#services" class="btn btn-outline">VER SERVICIOS</a>
         </div>
-      </div>
-      <div class="hero-visual">
-        <div class="stats-grid">
-          <div class="stat-card">
-            <span class="stat-value">10+</span>
-            <span class="stat-label">Anos de<br>experiencia</span>
+        <div class="fleet-stats" role="list" aria-label="Estadisticas de ahorro para flotas">
+          <div class="fleet-stat-card" role="listitem">
+            <span class="fleet-stat-value">15-30%</span>
+            <span class="fleet-stat-label">Reduccion en<br>consumo de diesel</span>
           </div>
-          <div class="stat-card">
-            <span class="stat-value">5K+</span>
-            <span class="stat-label">Inyectores<br>reparados</span>
+          <div class="fleet-stat-card" role="listitem">
+            <span class="fleet-stat-value">40%</span>
+            <span class="fleet-stat-label">Menos emisiones<br>contaminantes</span>
           </div>
-          <div class="stat-card">
-            <span class="stat-value">99%</span>
-            <span class="stat-label">Clientes<br>satisfechos</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-value">24h</span>
-            <span class="stat-label">Entrega<br>express</span>
+          <div class="fleet-stat-card" role="listitem">
+            <span class="fleet-stat-value">2x</span>
+            <span class="fleet-stat-label">Mas vida util<br>del inyector</span>
           </div>
         </div>
       </div>
-    </div>
-  </header>
+    </section>
 
-  <!-- ===== About Us ===== -->
-  <section class="about" id="about">
-    <div class="about-inner">
-      <div class="about-text">
-        <span class="section-tag">SOBRE NOSOTROS</span>
-        <h2>La confianza del<br>transporte guatemalteco</h2>
-        <p>Somos un laboratorio de inyeccion diesel fundado con la mision de ofrecer soluciones tecnicas de alto nivel
-          al sector transportista de Guatemala. Contamos con equipos de diagnostico de ultima generacion y un equipo de
-          tecnicos certificados con mas de una decada de experiencia.</p>
-        <p>Nuestro compromiso es devolver a cada inyector su rendimiento original, prolongando la vida util del motor y
-          contribuyendo a un transporte mas eficiente y limpio para nuestro pais.</p>
-        <div class="about-highlights">
-          <div class="about-highlight">
-            <span class="about-highlight-value">3</span>
-            <span class="about-highlight-label">Tecnicos<br>certificados</span>
-          </div>
-          <div class="about-highlight">
-            <span class="about-highlight-value">2</span>
-            <span class="about-highlight-label">Bancos de prueba<br>de ultima generacion</span>
-          </div>
-          <div class="about-highlight">
-            <span class="about-highlight-value">100%</span>
-            <span class="about-highlight-label">Repuestos<br>originales</span>
-          </div>
-        </div>
-      </div>
-      <div class="about-visual">
-        <div class="about-card">
-          <div class="about-card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-            </svg>
-          </div>
-          <h4>Mision</h4>
-          <p>Garantizar el maximo rendimiento de los motores diesel a traves de un servicio tecnico preciso, rapido y
-            confiable.</p>
-        </div>
-        <div class="about-card">
-          <div class="about-card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="12" cy="12" r="10" />
-              <path d="M12 16v-4M12 8h.01" />
-            </svg>
-          </div>
-          <h4>Vision</h4>
-          <p>Ser el laboratorio de referencia en Centro America para servicios de inyeccion diesel, impulsando la
-            eficiencia del transporte regional.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Process ===== -->
-  <section class="process" id="process">
-    <div class="section-header">
-      <span class="section-tag">COMO TRABAJAMOS</span>
-      <h2>Un proceso claro<br>y transparente</h2>
-      <p class="section-sub">De la recepcion a la entrega, cada paso esta diseñado para su tranquilidad.</p>
-    </div>
-    <div class="process-steps">
-      <div class="process-step">
-        <div class="step-number">01</div>
-        <div class="step-content">
-          <h3>Recepcion</h3>
-          <p>Recibimos su inyector y realizamos una inspeccion visual inicial. Le brindamos un presupuesto sin
-            compromiso.</p>
-        </div>
-        <span class="step-time">15 min</span>
-      </div>
-      <div class="process-connector" aria-hidden="true"></div>
-      <div class="process-step">
-        <div class="step-number">02</div>
-        <div class="step-content">
-          <h3>Diagnostico</h3>
-          <p>Analizamos el inyector en nuestro banco de prueba computarizado para identificar fallas con precision.</p>
-        </div>
-        <span class="step-time">1 - 2 horas</span>
-      </div>
-      <div class="process-connector" aria-hidden="true"></div>
-      <div class="process-step">
-        <div class="step-number">03</div>
-        <div class="step-content">
-          <h3>Limpieza y Reparacion</h3>
-          <p>Realizamos limpieza ultrasonica y reemplazamos componentes danados con repuestos originales.</p>
-        </div>
-        <span class="step-time">2 - 4 horas</span>
-      </div>
-      <div class="process-connector" aria-hidden="true"></div>
-      <div class="process-step">
-        <div class="step-number">04</div>
-        <div class="step-content">
-          <h3>Calibracion y Entrega</h3>
-          <p>Calibramos segun especificaciones del fabricante y le entregamos con informe tecnico detallado.</p>
-        </div>
-        <span class="step-time">1 - 2 horas</span>
-      </div>
-    </div>
-    <div class="process-note">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
-        <circle cx="12" cy="12" r="10" />
-        <polyline points="12 6 12 12 16 14" />
-      </svg>
-      <span>Tiempo total promedio: <strong>4 a 8 horas</strong>. Servicio express en 24 horas disponible.</span>
-    </div>
-  </section>
-
-  <!-- ===== Services ===== -->
-  <section class="services" id="services">
-    <div class="section-header">
-      <span class="section-tag">NUESTROS SERVICIOS</span>
-      <h2>Soluciones completas<br>para tu sistema de inyeccion</h2>
-    </div>
-    <div class="services-grid">
-      <div class="service-card">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8" />
-            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+    <!-- ===== Environmental / REVEMA ===== -->
+    <section class="eco" id="eco">
+      <div class="eco-inner">
+        <div class="eco-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
           </svg>
         </div>
-        <h3>Diagnostico</h3>
-        <p>Identificacion precisa de fallas con equipo computarizado de ultima generacion.</p>
-      </div>
-      <div class="service-card">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
-          </svg>
+        <h2>Compromiso Ambiental</h2>
+        <p class="eco-sub">Un inyector limpio y calibrado significa menos emisiones, mejor combustibilidad y un aire mas
+          limpio para Guatemala.</p>
+        <div class="eco-grid" role="list" aria-label="Beneficios ambientales">
+          <div class="eco-card" role="listitem">
+            <h4>REVEMA</h4>
+            <p>Tu vehiculo necesita pasar la revision vehicular ambiental. Inyectores sucios generan humo negro y fallan
+              la prueba. Te ayudamos a pasar sin problemas.</p>
+          </div>
+          <div class="eco-card" role="listitem">
+            <h4>Ahorro de Combustible</h4>
+            <p>Un inyector bien calibrado puede reducir el consumo de diesel hasta un 15%. En una flota de 20 vehiculos,
+              eso son miles de quetzales al ano.</p>
+          </div>
+          <div class="eco-card" role="listitem">
+            <h4>Reduccion de Emisiones</h4>
+            <p>El diesel sucio genera particulas PM2.5 y NOx. Nuestro servicio reduce las emisiones hasta en un 40%,
+              contribuyendo al aire limpio.</p>
+          </div>
         </div>
-        <h3>Limpieza Ultrasonica</h3>
-        <p>Limpieza profunda de inyectores mediante ultrasonido sin dano a componentes.</p>
-      </div>
-      <div class="service-card">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
-            <polyline points="17 6 23 6 23 12" />
-          </svg>
+        <div class="eco-cta" role="note">
+          <p>Aportamos a la meta nacional de reducir emisiones del parque vehicular guatemalteco.</p>
         </div>
-        <h3>Calibracion</h3>
-        <p>Ajuste de caudales y patrones de inyeccion segun especificaciones del fabricante.</p>
       </div>
-      <div class="service-card">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <path
-              d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
-          </svg>
-        </div>
-        <h3>Reparacion</h3>
-        <p>Reemplazo de sellos, toberas y partes internas con repuestos originales.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== Brands ===== -->
-  <section class="brands" id="brands">
-    <div class="section-header">
-      <span class="section-tag">MARCAS ATENDIDAS</span>
-      <h2>Trabajamos con las principales<br>marcas del mercado diesel</h2>
-    </div>
-    <div class="brands-grid">
-      <div class="brand-item"><span>Bosch</span></div>
-      <div class="brand-item"><span>Denso</span></div>
-      <div class="brand-item"><span>Delphi</span></div>
-      <div class="brand-item"><span>Siemens</span></div>
-      <div class="brand-item"><span>Stanadyne</span></div>
-      <div class="brand-item"><span>Lucas</span></div>
-      <div class="brand-item"><span>Common Rail</span></div>
-      <div class="brand-item"><span>CP pumps</span></div>
-    </div>
-    <div class="brands-vehicles">
-      <span class="section-tag">VEHICULOS</span>
-      <div class="vehicle-tags">
-        <span class="vehicle-tag">Toyota</span>
-        <span class="vehicle-tag">Nissan</span>
-        <span class="vehicle-tag">Ford</span>
-        <span class="vehicle-tag">Chevrolet</span>
-        <span class="vehicle-tag">Mercedes-Benz</span>
-        <span class="vehicle-tag">Hino</span>
-        <span class="vehicle-tag">Mitsubishi</span>
-        <span class="vehicle-tag">Isuzu</span>
-        <span class="vehicle-tag">Hyundai</span>
-        <span class="vehicle-tag">Kia</span>
-        <span class="vehicle-tag">Volkswagen</span>
-        <span class="vehicle-tag">Volvo</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Fleet / B2B ===== -->
-  <section class="fleet" id="fleet">
-    <div class="fleet-inner">
-      <div class="fleet-text">
-        <span class="section-tag">SERVICIO PARA FLOTAS</span>
-        <h2>Soluciones para empresas<br>de transporte y logistica</h2>
-        <p>Ofrecemos planes de mantenimiento preventivo para flotas de transporte de carga, pasajeros y maquinaria
-          pesada. Contratos mensuales con precios preferenciales y servicio prioritario.</p>
-        <ul class="fleet-features">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+    <!-- ===== Why Us ===== -->
+    <section class="whyus" id="whyus">
+      <div class="whyus-inner">
+        <h2>Por que elegir TurboPro?</h2>
+        <p class="whyus-sub">Tecnologia, experiencia y compromiso en cada servicio.</p>
+        <div class="badges" role="list" aria-label="Razones para elegirnos">
+          <span class="badge-pill" role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
               <polyline points="22 4 12 14.01 9 11.01" />
-            </svg>
-            Descuentos por volumen en servicio de inyectores
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+            </svg> Equipos certificados</span>
+          <span class="badge-pill" role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
               <polyline points="22 4 12 14.01 9 11.01" />
-            </svg>
-            Servicio prioritario con entrega en menos de 24 horas
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+            </svg> Tecnicos especializados</span>
+          <span class="badge-pill" role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
               <polyline points="22 4 12 14.01 9 11.01" />
-            </svg>
-            Informes tecnicos por unidad para control de flota
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+            </svg> Garantia de servicio</span>
+          <span class="badge-pill" role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
               <polyline points="22 4 12 14.01 9 11.01" />
-            </svg>
-            Asesoria tecnica para optimizar consumo de diesel
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+            </svg> Presupuesto sin costo</span>
+          <span class="badge-pill" role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
               <polyline points="22 4 12 14.01 9 11.01" />
-            </svg>
-            Revision preventiva programada
-          </li>
-        </ul>
-        <a href="https://wa.me/50200000000?text=Hola%2C%20me%20interesa%20el%20servicio%20para%20flotas" target="_blank"
-          rel="noopener" class="btn btn-primary fleet-btn">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" style="margin-right:8px">
-            <path
-              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-          </svg>
-          Cotizacion para mi flota
-        </a>
-      </div>
-      <div class="fleet-stats">
-        <div class="fleet-stat-card">
-          <span class="fleet-stat-value">15-30%</span>
-          <span class="fleet-stat-label">Reduccion en<br>consumo de diesel</span>
-        </div>
-        <div class="fleet-stat-card">
-          <span class="fleet-stat-value">40%</span>
-          <span class="fleet-stat-label">Menos emisiones<br>contaminantes</span>
-        </div>
-        <div class="fleet-stat-card">
-          <span class="fleet-stat-value">2x</span>
-          <span class="fleet-stat-label">Mas vida util<br>del inyector</span>
+            </svg> Todas las marcas</span>
+          <span class="badge-pill" role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg> Entrega rapida</span>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== Environmental / REVEMA ===== -->
-  <section class="eco" id="eco">
-    <div class="eco-inner">
-      <div class="eco-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-          <circle cx="9" cy="7" r="4" />
-          <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-          <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-        </svg>
+    <!-- ===== Testimonials ===== -->
+    <section class="testimonials" id="testimonials">
+      <div class="section-header">
+        <span class="section-tag">TESTIMONIOS</span>
+        <h2>Lo que dicen nuestros<br>clientes</h2>
       </div>
-      <h2>Compromiso Ambiental</h2>
-      <p class="eco-sub">Un inyector limpio y calibrado significa menos emisiones, mejor combustibilidad y un aire mas
-        limpio para Guatemala.</p>
-      <div class="eco-grid">
-        <div class="eco-card">
-          <h4>REVEMA</h4>
-          <p>Tu vehiculo necesita pasar la revision vehicular ambiental. Inyectores sucios generan humo negro y fallan
-            la prueba. Te ayudamos a pasar sin problemas.</p>
+      <div class="testimonials-grid" role="list" aria-label="Testimonios de clientes">
+        <div class="testimonial-card" role="listitem">
+          <div class="testimonial-stars" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-text">"Llevamos nuestra flota de 15 camiones a TurboPro y el ahorro en diesel fue
+            notable desde el primer mes. Excelente servicio y muy profesionales."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">MR</div>
+            <div>
+              <strong>Marco Reyes</strong>
+              <span>Transportista de carga - Guatemala</span>
+            </div>
+          </div>
         </div>
-        <div class="eco-card">
-          <h4>Ahorro de Combustible</h4>
-          <p>Un inyector bien calibrado puede reducir el consumo de diesel hasta un 15%. En una flota de 20 vehiculos,
-            eso son miles de quetzales al ano.</p>
+        <div class="testimonial-card" role="listitem">
+          <div class="testimonial-stars" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-text">"Mi camioneta Toyota no pasaba el REVEMA. TurboPro le hizo la limpieza y
+            calibracion y paso sin problema. Ahora el motor funciona como nuevo."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">LC</div>
+            <div>
+              <strong>Luis Contreras</strong>
+              <span>Conductor particular - Mixco</span>
+            </div>
+          </div>
         </div>
-        <div class="eco-card">
-          <h4>Reduccion de Emisiones</h4>
-          <p>El diesel sucio genera particulas PM2.5 y NOx. Nuestro servicio reduce las emisiones hasta en un 40%,
-            contribuyendo al aire limpio.</p>
+        <div class="testimonial-card" role="listitem">
+          <div class="testimonial-stars" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-text">"Tienen los mejores precios y la entrega express me salvo un lunes de deliver.
+            Recomendado al 100% para cualquier marca de diesel."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">AS</div>
+            <div>
+              <strong>Ana Sofia Mendez</strong>
+              <span>Empresaria de autobuses - Villa Nueva</span>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="eco-cta">
-        <p>Aportamos a la meta nacional de reducir emisiones del parque vehicular guatemalteco.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== Why Us ===== -->
-  <section class="whyus" id="whyus">
-    <div class="whyus-inner">
-      <h2>Por que elegir TurboPro?</h2>
-      <p class="whyus-sub">Tecnologia, experiencia y compromiso en cada servicio.</p>
-      <div class="badges">
-        <span class="badge-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-            <polyline points="22 4 12 14.01 9 11.01" />
-          </svg> Equipos certificados</span>
-        <span class="badge-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-            <polyline points="22 4 12 14.01 9 11.01" />
-          </svg> Tecnicos especializados</span>
-        <span class="badge-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-            <polyline points="22 4 12 14.01 9 11.01" />
-          </svg> Garantia de servicio</span>
-        <span class="badge-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-            <polyline points="22 4 12 14.01 9 11.01" />
-          </svg> Presupuesto sin costo</span>
-        <span class="badge-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-            <polyline points="22 4 12 14.01 9 11.01" />
-          </svg> Todas las marcas</span>
-        <span class="badge-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-            <polyline points="22 4 12 14.01 9 11.01" />
-          </svg> Entrega rapida</span>
+    <!-- ===== Blog / Tips ===== -->
+    <section class="blog" id="blog">
+      <div class="section-header">
+        <span class="section-tag">CONSEJOS</span>
+        <h2>Mantenimiento diesel<br>para propietarios</h2>
+        <p class="section-sub">Aprenda a cuidar su motor y ahorrar en combustible.</p>
       </div>
-    </div>
-  </section>
+      <div class="blog-grid" role="list" aria-label="Articulos de consejos">
+        <article class="blog-card" role="listitem">
+          <div class="blog-tag">MANTENIMIENTO</div>
+          <h3>5 senales de que sus inyectores necesitan servicio</h3>
+          <p>Humo negro excesivo, perdida de potencia, motor irregular... Estos son los sintomas que no debe ignorar.
+          </p>
+          <span class="blog-date">Leer mas</span>
+        </article>
+        <article class="blog-card" role="listitem">
+          <div class="blog-tag">AHORRO</div>
+          <h3>Como inyectores sucios aumentan su factura de diesel</h3>
+          <p>Un inyector con depositos reduce la eficiencia de combustion hasta un 20%. Aprenda como prevenirlo.</p>
+          <span class="blog-date">Leer mas</span>
+        </article>
+        <article class="blog-card" role="listitem">
+          <div class="blog-tag">AMBIENTE</div>
+          <h3>Que es el REVEMA y porque su diesel debe estar en optimas condiciones</h3>
+          <p>La revision vehicular ambiental es obligatoria. Descubra como mantener su vehiculo listo para pasar.</p>
+          <span class="blog-date">Leer mas</span>
+        </article>
+      </div>
+    </section>
 
-  <!-- ===== Testimonials ===== -->
-  <section class="testimonials" id="testimonials">
-    <div class="section-header">
-      <span class="section-tag">TESTIMONIOS</span>
-      <h2>Lo que dicen nuestros<br>clientes</h2>
-    </div>
-    <div class="testimonials-grid">
-      <div class="testimonial-card">
-        <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p class="testimonial-text">"Llevamos nuestra flota de 15 camiones a TurboPro y el ahorro en diesel fue notable
-          desde el primer mes. Excelente servicio y muy profesionales."</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar">MR</div>
-          <div>
-            <strong>Marco Reyes</strong>
-            <span>Transportista de carga - Guatemala</span>
-          </div>
-        </div>
+    <!-- ===== Contact ===== -->
+    <section class="contact" id="contact">
+      <div class="section-header">
+        <span class="section-tag">CONTACTO</span>
+        <h2>Solicite su<br>presupuesto sin costo</h2>
+        <p class="section-sub">Escribanos o visite nuestras instalaciones. Atendemos de lunes a sabado.</p>
       </div>
-      <div class="testimonial-card">
-        <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p class="testimonial-text">"Mi camioneta Toyota no pasaba el REVEMA. TurboPro le hizo la limpieza y calibracion
-          y paso sin problema. Ahora el motor funciona como nuevo."</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar">LC</div>
-          <div>
-            <strong>Luis Contreras</strong>
-            <span>Conductor particular - Mixco</span>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </div>
+            <div>
+              <strong>Telefono</strong>
+              <a href="tel:+50236181053" class="contact-link">+502 3618-1053</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <strong>Direccion</strong>
+              <span>Zona 10, Ciudad de Guatemala</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <div>
+              <strong>Horario</strong>
+              <span>Lunes a Viernes: 8:00 - 17:00<br>Sabado: 8:00 - 13:00</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:info@turboprodiesel.com" class="contact-link">info@turboprodiesel.com</a>
+            </div>
+          </div>
+          <div class="map-container">
+            <iframe
+              data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3860.8!2d-90.5!3d14.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTTCsDM2JzAwLjAiTiA5MMKwMzAnMDAuMCJX!5e0!3m2!1ses!2sgt!4v1"
+              width="100%" height="220" style="border:0;border-radius:8px;" loading="lazy" allowfullscreen=""
+              title="Ubicacion TurboPro Diesel"></iframe>
           </div>
         </div>
-      </div>
-      <div class="testimonial-card">
-        <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p class="testimonial-text">"Tienen los mejores precios y la entrega express me salvo un lunes de deliver.
-          Recomendado al 100% para cualquier marca de diesel."</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar">AS</div>
-          <div>
-            <strong>Ana Sofia Mendez</strong>
-            <span>Empresaria de autobuses - Villa Nueva</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Blog / Tips ===== -->
-  <section class="blog" id="blog">
-    <div class="section-header">
-      <span class="section-tag">CONSEJOS</span>
-      <h2>Mantenimiento diesel<br>para propietarios</h2>
-      <p class="section-sub">Aprenda a cuidar su motor y ahorrar en combustible.</p>
-    </div>
-    <div class="blog-grid">
-      <article class="blog-card">
-        <div class="blog-tag">MANTENIMIENTO</div>
-        <h3>5 senales de que sus inyectores necesitan servicio</h3>
-        <p>Humo negro excesivo, perdida de potencia, motor irregular... Estos son los sintomas que no debe ignorar.</p>
-        <span class="blog-date">Leer mas</span>
-      </article>
-      <article class="blog-card">
-        <div class="blog-tag">AHORRO</div>
-        <h3>Como inyectores sucios aumentan su factura de diesel</h3>
-        <p>Un inyector con depositos reduce la eficiencia de combustion hasta un 20%. Aprenda como prevenirlo.</p>
-        <span class="blog-date">Leer mas</span>
-      </article>
-      <article class="blog-card">
-        <div class="blog-tag">AMBIENTE</div>
-        <h3>Que es el REVEMA y porque su diesel debe estar en optimas condiciones</h3>
-        <p>La revision vehicular ambiental es obligatoria. Descubra como mantener su vehiculo listo para pasar.</p>
-        <span class="blog-date">Leer mas</span>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===== Contact ===== -->
-  <section class="contact" id="contact">
-    <div class="section-header">
-      <span class="section-tag">CONTACTO</span>
-      <h2>Solicite su<br>presupuesto sin costo</h2>
-      <p class="section-sub">Escribanos o visite nuestras instalaciones. Atendemos de lunes a sabado.</p>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-info">
-        <div class="contact-item">
-          <div class="contact-item-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path
-                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-            </svg>
-          </div>
-          <div>
-            <strong>Telefono</strong>
-            <span>+502 0000-0000</span>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-item-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-              <circle cx="12" cy="10" r="3" />
-            </svg>
-          </div>
-          <div>
-            <strong>Direccion</strong>
-            <span>Zona 10, Ciudad de Guatemala</span>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-item-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="10" />
-              <polyline points="12 6 12 12 16 14" />
-            </svg>
-          </div>
-          <div>
-            <strong>Horario</strong>
-            <span>Lunes a Viernes: 8:00 - 17:00<br>Sabado: 8:00 - 13:00</span>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-item-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-              <polyline points="22,6 12,13 2,6" />
-            </svg>
-          </div>
-          <div>
-            <strong>Email</strong>
-            <span>info@turboprodiesel.com</span>
-          </div>
-        </div>
-        <div class="map-container">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3860.8!2d-90.5!3d14.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTTCsDM2JzAwLjAiTiA5MMKwMzAnMDAuMCJX!5e0!3m2!1ses!2sgt!4v1"
-            width="100%" height="220" style="border:0;border-radius:8px;" allowfullscreen="" loading="lazy"
-            title="Ubicacion TurboPro Diesel"></iframe>
-        </div>
-      </div>
-      <form class="contact-form" id="contactForm">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="name">Nombre completo</label>
-            <input type="text" id="name" name="name" placeholder="Su nombre" required />
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nombre completo</label>
+              <input type="text" id="name" name="name" placeholder="Su nombre" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Telefono</label>
+              <input type="tel" id="phone" name="phone" placeholder="+502 3618-1053" required autocomplete="tel" />
+            </div>
           </div>
           <div class="form-group">
-            <label for="phone">Telefono</label>
-            <input type="tel" id="phone" name="phone" placeholder="+502 0000-0000" required />
+            <label for="email">Correo electronico</label>
+            <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" autocomplete="email" />
           </div>
-        </div>
-        <div class="form-group">
-          <label for="email">Correo electronico</label>
-          <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" />
-        </div>
-        <div class="form-group">
-          <label for="vehicle">Tipo de vehiculo / Marca</label>
-          <select id="vehicle" name="vehicle">
-            <option value="">Seleccione una opcion</option>
-            <option value="camioneta">Camioneta diesel</option>
-            <option value="camion">Camion de carga</option>
-            <option value="autobus">Autobus / Camioneta de pasajeros</option>
-            <option value="maquinaria">Maquinaria pesada</option>
-            <option value="particular">Vehiculo particular</option>
-            <option value="flota">Flota (multiples vehiculos)</option>
-            <option value="otro">Otro</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="service">Servicio solicitado</label>
-          <select id="service" name="service">
-            <option value="">Seleccione una opcion</option>
-            <option value="diagnostico">Diagnostico</option>
-            <option value="limpieza">Limpieza ultrasonica</option>
-            <option value="calibracion">Calibracion</option>
-            <option value="reparacion">Reparacion completa</option>
-            <option value="paquete">Paquete completo (todos los servicios)</option>
-            <option value="flota">Servicio para flota</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="message">Mensaje</label>
-          <textarea id="message" name="message" rows="4"
-            placeholder="Describa su necesidad o cantidad de inyectores..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn-full">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"
-            style="margin-right:8px">
-            <line x1="22" y1="2" x2="11" y2="13" />
-            <polygon points="22 2 15 22 11 13 2 9 22 2" />
-          </svg>
-          Enviar mensaje
-        </button>
-        <p class="form-note">O escribanos directamente por WhatsApp para una respuesta inmediata.</p>
-      </form>
-    </div>
-  </section>
+          <div class="form-group">
+            <label for="vehicle">Tipo de vehiculo / Marca</label>
+            <select id="vehicle" name="vehicle">
+              <option value="">Seleccione una opcion</option>
+              <option value="camioneta">Camioneta diesel</option>
+              <option value="camion">Camion de carga</option>
+              <option value="autobus">Autobus / Camioneta de pasajeros</option>
+              <option value="maquinaria">Maquinaria pesada</option>
+              <option value="particular">Vehiculo particular</option>
+              <option value="flota">Flota (multiples vehiculos)</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="service">Servicio solicitado</label>
+            <select id="service" name="service">
+              <option value="">Seleccione una opcion</option>
+              <option value="diagnostico">Diagnostico</option>
+              <option value="limpieza">Limpieza ultrasonica</option>
+              <option value="calibracion">Calibracion</option>
+              <option value="reparacion">Reparacion completa</option>
+              <option value="paquete">Paquete completo (todos los servicios)</option>
+              <option value="flota">Servicio para flota</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="4"
+              placeholder="Describa su necesidad o cantidad de inyectores..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" aria-label="Enviar formulario de contacto">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"
+              style="margin-right:8px" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            Enviar mensaje
+          </button>
+          <p class="form-note">O escribanos directamente por WhatsApp para una respuesta inmediata.</p>
+        </form>
+      </div>
+    </section>
 
-  <!-- ===== Why Us (Economic Impact) ===== -->
+  </main>
 
   <!-- ===== Footer ===== -->
-  <footer class="footer" id="footer">
+  <footer class="footer" id="footer" role="contentinfo">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="#" class="logo logo-sm">
-          <span class="logo-icon logo-icon-sm">
+        <a href="#" class="logo logo-sm" aria-label="TurboPro Diesel - Inicio">
+          <span class="logo-icon logo-icon-sm" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round">
               <circle cx="12" cy="12" r="3" />
@@ -695,21 +864,23 @@
         </a>
         <p class="footer-desc">Laboratorio especializado en diagnostico, limpieza, calibracion y reparacion de
           inyectores diesel. Mas de 10 anos sirviendo al transporte guatemalteco.</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Facebook" class="social-link">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+        <div class="footer-social" role="list" aria-label="Redes sociales">
+          <a href="#" aria-label="Facebook de TurboPro Diesel" class="social-link" role="listitem">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
               <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
             </svg>
           </a>
-          <a href="#" aria-label="Instagram" class="social-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+          <a href="#" aria-label="Instagram de TurboPro Diesel" class="social-link" role="listitem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"
+              aria-hidden="true">
               <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
               <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
               <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
             </svg>
           </a>
-          <a href="https://wa.me/50200000000" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-link">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+          <a href="https://wa.me/50236181053" target="_blank" rel="noopener" aria-label="WhatsApp de TurboPro Diesel"
+            class="social-link" role="listitem">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
               <path
                 d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
             </svg>
@@ -739,8 +910,8 @@
       <div class="footer-links">
         <strong>Contacto</strong>
         <ul>
-          <li>+502 0000-0000</li>
-          <li>info@turboprodiesel.com</li>
+          <li><a href="tel:+50236181053">+502 3618-1053</a></li>
+          <li><a href="mailto:info@turboprodiesel.com">info@turboprodiesel.com</a></li>
           <li>Zona 10, Ciudad de Guatemala</li>
           <li>L-V: 8:00 - 17:00</li>
           <li>S: 8:00 - 13:00</li>
@@ -753,15 +924,43 @@
   </footer>
 
   <!-- ===== WhatsApp Floating Button ===== -->
-  <a href="https://wa.me/50200000000?text=Hola%2C%20me%20interesa%20un%20servicio%20de%20inyectores%20diesel"
+  <a href="https://wa.me/50236181053?text=Hola%2C%20me%20interesa%20un%20servicio%20de%20inyectores%20diesel"
     target="_blank" rel="noopener" class="whatsapp-float" id="whatsappFloat" aria-label="Contactar por WhatsApp">
-    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
       <path
         d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
     </svg>
   </a>
 
-  <script src="js/main.js"></script>
+  <!-- ===== Back to Top ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba" title="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- ===== Cookie Consent ===== -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Aviso de cookies"
+    aria-describedby="cookieDesc">
+    <div class="cookie-content">
+      <div class="cookie-text">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"
+          class="cookie-icon" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <line x1="12" y1="16" x2="12" y2="12" />
+          <line x1="12" y1="8" x2="12.01" y2="8" />
+        </svg>
+        <p id="cookieDesc">Este sitio utiliza cookies para mejorar su experiencia. Al continuar navegando, usted acepta
+          nuestra politica de uso de cookies conforme a la Ley de Proteccion de Datos Personales de Guatemala.</p>
+      </div>
+      <div class="cookie-actions">
+        <button class="btn btn-primary btn-sm" id="cookieAccept" aria-label="Aceptar cookies">Aceptar</button>
+        <button class="btn btn-outline btn-sm" id="cookieReject" aria-label="Rechazar cookies">Rechazar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
 </body>
 
 </html>
